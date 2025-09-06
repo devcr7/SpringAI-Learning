@@ -1,0 +1,19 @@
+spring:
+  application:
+    name: spring-ai
+  ai:
+    chat:
+      client:
+        enabled: false
+    openai:
+      api-key: ${OPENAI_API_KEY}
+      base-url: https://api.groq.com/openai
+      chat:
+        options:
+          model: ${LLM_MODEL_1}
+    anthropic:
+      api-key: ${ANTHROPIC_API_KEY}
+      base-url: https://api.groq.com/openai
+      chat:
+        options:
+          model: ${LLM_MODEL_2}

@@ -12,9 +12,9 @@ public class ModelsController {
 
     private final ChatClient chatClient;
 
-    public ModelsController(ChatClient.Builder builder, VectorStore vectorStore) {
+    public ModelsController(ChatClient.Builder builder) {
         this.chatClient = builder
-                .defaultAdvisors(new QuestionAnswerAdvisor(vectorStore))
+//                .defaultAdvisors(new QuestionAnswerAdvisor(vectorStore))
                 .build();
     }
 

@@ -17,7 +17,7 @@ import java.nio.file.Path;
 import java.nio.file.Paths;
 import java.util.List;
 
-@Configuration
+//@Configuration
 public class RagConfig {
 
     private static final Logger log = LoggerFactory.getLogger(RagConfig.class);

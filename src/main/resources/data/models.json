@@ -1,0 +1,44 @@
+{
+  "models": [
+    {
+      "company": "OpenAI",
+      "model": "GPT-4",
+      "contextWindowSize": 128000
+    },
+    {
+      "company": "OpenAI",
+      "model": "GPT-3.5",
+      "contextWindowSize": 16000
+    },
+    {
+      "company": "Anthropic",
+      "model": "Claude 3 Opus",
+      "contextWindowSize": 200000
+    },
+    {
+      "company": "Anthropic",
+      "model": "Claude 3 Sonnet",
+      "contextWindowSize": 200000
+    },
+    {
+      "company": "Anthropic",
+      "model": "Claude 3 Haiku",
+      "contextWindowSize": 200000
+    },
+    {
+      "company": "Google",
+      "model": "Gemini 1.5 Pro",
+      "contextWindowSize": 1000000
+    },
+    {
+      "company": "Mistral",
+      "model": "Mistral Large",
+      "contextWindowSize": 32000
+    },
+    {
+      "company": "Meta",
+      "model": "Llama-3-70B",
+      "contextWindowSize": 16000
+    }
+  ]
+}

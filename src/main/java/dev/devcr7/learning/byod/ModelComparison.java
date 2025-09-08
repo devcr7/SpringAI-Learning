@@ -1,5 +1,7 @@
 package dev.devcr7.learning.byod;
 
+import dev.devcr7.learning.output.Itinerary;
+import dev.devcr7.learning.rag.Models;
 import org.springframework.ai.chat.client.ChatClient;
 import org.springframework.web.bind.annotation.GetMapping;
 import org.springframework.web.bind.annotation.RestController;
@@ -22,7 +24,7 @@ public class ModelComparison {
     }
 
     @GetMapping("/models/stuff-the-prompt")
-    public String modelsStuffThePrompt() {
+    public Models modelsStuffThePrompt() {
 
         var system = """
             If you are asked about up-to-date LLMs and their context windows, here is some information to help with your response:
@@ -46,7 +48,7 @@ public class ModelComparison {
                 .system(system)
                 .user("Can you give me list LLM models and their current context window?")
                 .call()
-                .content();
+                .entity(Models.class);
     }
 
 }
